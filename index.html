@@ -107,4 +107,9 @@ addEventListener('scroll',()=>{if(calm)return;const p=Math.min(1,scrollY/innerHe
 all('a[href="#home"],a[href="#about"]').forEach(a=>a.onclick=e=>{e.preventDefault();scrollTo({top:a.hash=='#home'?0:$('.run').offsetTop,behavior:'smooth'})});
 const U='https://toothsuite.in/wp-content/uploads/2026/';
 all('.doc').forEach((c,i)=>{const m=new Image;m.alt=c.querySelector('h3').textContent;m.onload=()=>{c.querySelector('i').style.visibility='hidden';c.classList.add('pic');c.prepend(m)};m.src=U+['06/doctor_4-e1780486500489.png', '07/Image-Jul-7-2026-03_43_19-PM-1-e1783419416750-751x1024.webp', '06/doctor_3-e1781677421761.png', '07/Image-Jul-7-2026-04_21_19-PM-e1783421594524-790x1024.webp', '06/ChatGPT-Image-Jun-1-2026-05_01_23-PM-1024x981.png', '06/ChatGPT-Image-Jun-16-2026-04_03_34-PM-e1781606206907-968x1024.webp'][i]});
-</script></body></html>
+</script>
+<script>
+window.si = window.si || function () { (window.siq = window.siq || []).push(arguments); };
+</script>
+<script defer src="/_vercel/speed-insights/script.js"></script>
+</body></html>

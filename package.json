@@ -1,0 +1,14 @@
+{
+  "name": "tooth-suite-dental-care",
+  "version": "1.0.0",
+  "description": "Tooth Suite Dental Care - Single-page dental clinic website",
+  "private": true,
+  "scripts": {
+    "dev": "echo 'Development server not configured for static HTML'",
+    "build": "echo 'No build step required for static HTML'",
+    "lint": "echo 'No linter configured'"
+  },
+  "dependencies": {
+    "@vercel/speed-insights": "^1.0.0"
+  }
+}
